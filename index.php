@@ -4,7 +4,7 @@
 ?>
 <main>
     <!-- Banner area start here -->
-    <div class="banner-three-area">
+    <div class="banner-three-area h-screen">
         <div class="banner-three__bg">
             <img class="sway_Y__animation" src="assets/images/bg/banner-three-bg.png" alt="bg-image">
         </div>
@@ -56,7 +56,7 @@
     <!-- Banner area end here -->
 
     <!-- About area start here -->
-    <section class="about-area about-three-area sub-bg pt-120">
+    <section class="about-area about-three-area sub-bg pt-70 h-screen">
         <div class="about__shape wow slideInLeft" data-wow-delay="400ms" data-wow-duration="1500ms">
             <img src="assets/images/shape/about-three-line.png" alt="shape">
         </div>
@@ -67,7 +67,7 @@
             <img class="sway_Y__animation" src="assets/images/shape/about-three-box-down.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row g-4 align-items-center">
+            <div class="row align-items-center">
                 <div class="col-lg-5 order-2 order-lg-1">
                     <div class="about-three__left-item">
                         <div class="section-header mb-40 text-justify">
@@ -136,12 +136,12 @@
             </div>
         </div>
     </section>
-    <section class="about-two-area pt-120">
+    <section class="about-two-area pt-70 h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row g-4">
+            <div class="row align-items-center">
                 <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
@@ -181,12 +181,12 @@
             </div>
         </div>
     </section>
-    <section class="about-two-area">
+    <section class="about-two-area h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row g-4">
+            <div class="row align-items-center">
                 <div class="col-xl-6">
                     <div class="section-header pt-50 text-justify">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
@@ -229,7 +229,7 @@
             </div>
         </div>
     </section>
-    <section class="service-three-area pb-120">
+    <section class="service-three-area pb-120 h-screen">
         <div class="service-three__shape">
             <img class="sway__animationX" src="assets/images/shape/service-three-shape.png" alt="shape">
         </div>
@@ -237,7 +237,7 @@
             <div class="section-header text-center mb-60">
                 <h2 class="wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">Our Services</h2>
             </div>
-            <div class="row g-4">
+            <div class="row align-items-center">
                 <div class="col-xl-4 col-md-6 wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <div class="service-three__item">
                         <div class="service-three__image image">
@@ -321,10 +321,10 @@
  
 
     <!-- Testimonial area start here -->
-    <section class="testimonial-three-area pt-120 pb-120 bg-image sub-bg"
+    <section class="testimonial-three-area pt-70 pb-70 bg-image sub-bg h-screen"
         data-background="assets/images/bg/testimonial-three-bg.png">
-        <div class="testimonial-three__wrp container">
-            <div class="row g-4">
+        <div class="testimonial-three__wrp container px-3">
+            <div class="row align-items-center">
                 <div class="col-md-6 col-lg-5 col-xl-3 text-justify">
                     <div class="section-header mb-40">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
@@ -452,13 +452,13 @@
             </div>
         </div>
     </section>
-    <section class="process-area pt-120 pb-120">
+    <section class="process-area pt-70 pb-70 h-screen">
         <div class="container">
             <div class="section-header text-center mb-60">
                 <h2 class="wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">How To Appy
                 </h2>
             </div>
-            <div class="row g-4">
+            <div class="row align-items-center">
                 <div class="col-lg-4 wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <div class="process__item mb-100">
                         <div class="process-arry bobble__animation">
@@ -521,7 +521,7 @@
             </div>
         </div>
     </section>
-    <section class="process-area pb-120">
+    <section class="process-area pb-70 h-screen">
         <div class="container">
             <div class="section-header text-center mb-60">
                 <h2 class="wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">Frequently Asked Questions ?

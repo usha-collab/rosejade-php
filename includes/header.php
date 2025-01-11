@@ -28,7 +28,7 @@
         <link rel="stylesheet" href="assets/css/style.css">
 
         <style>
-        .active {
+        .main-menu .active {
             color:#d44467!important;
         }
     </style>

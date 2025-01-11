@@ -4,7 +4,7 @@ include 'includes/header.php';
 
 <main>
     <!-- Page banner area start here -->
-    <section class="banner__inner-page bg-image pt-180 pb-180 bg-image"
+    <section class="banner__inner-page bg-image pt-180 pb-180 bg-image h-screen"
         data-background="assets/images/banner/line-of-credit.png">
         <div class="shape2 wow slideInLeft" data-wow-delay="00ms" data-wow-duration="1500ms">
             <img src="assets/images/banner/inner-banner-shape2.png" alt="shape">
@@ -39,7 +39,7 @@ include 'includes/header.php';
             </div>
         </div>
     </section> -->
-    <section class="service-single-area pt-120">
+    <section class="service-single-area pt-70 h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
@@ -81,7 +81,7 @@ include 'includes/header.php';
             </div>
         </div>
     </section>
-    <section class="service-single-area pt-120">
+    <section class="service-single-area pt-70 h-screen">
         <div class="container">
             <div class="row g-4">
             <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
@@ -187,7 +187,7 @@ include 'includes/header.php';
             </div>
         </div>
     </section> -->
-    <section class="service-single-area pt-120">
+    <section class="service-single-area pt-70 h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
@@ -242,7 +242,7 @@ include 'includes/header.php';
             </div>
         </div>
     </section>
-    <section class="service-single-area pt-120">
+    <section class="service-single-area pt-70 h-screen">
         <div class="container">
             <div class="row g-4">
             <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
@@ -306,7 +306,7 @@ include 'includes/header.php';
             </div>
         </div>
     </section>
-    <section class="service-single-area pb-120 pt-120">
+    <section class="service-single-area pb-70 pt-70 h-screen">
         <div class="container">
             <div class="row g-4">
                 <div class="col-lg-12 order-2 order-lg-1">

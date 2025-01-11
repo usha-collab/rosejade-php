@@ -6,7 +6,7 @@
     
     <main class="text-justify">
         <!-- Page banner area start here -->
-        <section class="banner__inner-page bg-image pt-180 pb-180 bg-image"
+        <section class="banner__inner-page bg-image pt-180 pb-180 bg-image h-screen"
             data-background="assets/images/banner/terms-and-condition-banner.png">
             <div class="shape2 wow slideInLeft" data-wow-delay="00ms" data-wow-duration="1500ms">
                 <img src="assets/images/banner/inner-banner-shape2.png" alt="shape">
@@ -27,7 +27,7 @@
         <!-- Page banner area end here -->
 
         <!-- Service area start here -->
-        <section class="service-single-area pt-120 pb-120">
+        <section class="service-single-area pt-120 pb-120 h-screen">
             <div class="container">
                 <div class="row g-4">
                     <div class="col-lg-12 order-2 order-lg-1">

@@ -322,7 +322,7 @@ CSS TABLE OF CONTENTS
 		},
 		breakpoints: {
 			1200: {
-				slidesPerView: 3,
+				slidesPerView: 2,
 			},
 			992: {
 				slidesPerView: 2,

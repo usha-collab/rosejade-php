@@ -5,7 +5,7 @@
 
 <main>
     <!-- Page banner area start here -->
-    <section class="banner__inner-page bg-image pt-180 pb-180 bg-image"
+    <section class="banner__inner-page bg-image pt-180 pb-180 bg-image h-screen"
         data-background="assets/images/banner/eqf.png">
         <div class="shape2 wow slideInLeft" data-wow-delay="00ms" data-wow-duration="1500ms">
             <img src="assets/images/banner/inner-banner-shape2.png" alt="shape">
@@ -71,14 +71,14 @@
         </div>
     </section> -->
 
-    <section class="service-single-area pt-120">
+    <section class="service-single-area pt-70 h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
             <div class="row g-4">
                 <div class="col-xl-6 text-justify">
-                    <div class="section-header pt-70">
+                    <div class="section-header  service-title pt-70">
                     <h3 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
                         Fuel Your Business Growth with Equipment Financing
@@ -108,7 +108,7 @@
             </div>
         </div>
     </section>
-    <section class="service-single-area pt-120">
+    <section class="service-single-area pt-70 h-screen">
         <div class="container">
             <div class="row g-4">
             <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
@@ -124,7 +124,7 @@
                     </div>
                 </div>
                 <div class="col-xl-6 text-justify">
-                    <div class="section-header px-3 pt-70">
+                    <div class="section-header service-title pt-70">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
                         Why Choose Equipment Financing?</h3>
@@ -141,14 +141,14 @@
         </div>
     </section>
    
-    <section class="service-single-area pt-120">
+    <section class="service-single-area pt-70 h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
             <div class="row g-4">
                 <div class="col-xl-6 text-justify">
-                    <div class="section-header pt-50">
+                    <div class="section-header service-title">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
                         Benefits of Equipment Financing at Rose Jade Inc.
@@ -207,7 +207,7 @@
     </section>
 
 
-    <section class="service-single-area pt-120">
+    <section class="service-single-area pt-70 h-screen">
         <div class="container">
             <div class="row g-4">
             <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
@@ -223,7 +223,7 @@
                     </div>
                 </div>
                 <div class="col-xl-6 text-justify">
-                    <div class="section-header px-3 ">
+                    <div class="section-header service-title">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">    
                     Features of Equipment Financing</h3>
@@ -233,7 +233,7 @@
                         <ul class="mb-20">
                             <li>
                                 <b>
-                                    Flexible Financing Options:
+                                 Flexible Financing Options:
                                 </b>
                                 Choose between leasing or purchasing equipment based on your
                                 business needs. Financing terms can be tailored, with customizable
@@ -267,12 +267,92 @@
             </div>
         </div>
     </section>
-    <section class="service-single-area pb-120 pt-120">
+    <section class="process-area pt-70 h-screen">
+        <div class="container">
+            <div class="section-header text-center mb-60">
+                <h2 class="wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">Equipment Financing Application Process
+                </h2>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
+                    <div class="process__item">
+                        <div class="process-arry bobble__animation">
+                            <img src="assets/images/process/process-arry.png" alt="arry-icon">
+                        </div>
+                        <div class="process__image">
+                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <span class="process-number">1</span>
+                        </div>
+                        <div class="process__content text-justify">
+                            <h4 class="mt-25 mb-10">
+                            Submit Your Application
+                            </h4>
+                            <p>Complete a simple online form with basic business details and equipment information.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">
+                    <div class="process__item mb-100">
+                        <div class="process-arry bobble__animation">
+                            <img src="assets/images/process/process-arry.png" alt="arry-icon">
+                        </div>
+                        <div class="process__image">
+                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <span class="process-number">2</span>
+                        </div>
+                        <div class="process__content text-justify">
+                            <h4 class="mt-2 mb-35">
+                            Quick Approval
+                            </h4>
+                            <p>Get a tailored financing decision within 3-4 hours based on your business needs.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
+                    <div class="process__item">
+                    <div class="process-arry bobble__animation">
+                            <img src="assets/images/process/process-arry.png" alt="arry-icon">
+                        </div>
+                        <div class="process__image">
+                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <span class="process-number">3</span>
+                        </div>
+                        <div class="process__content text-justify">
+                            <h4 class="mt-25 mb-35">
+                            Choose Your Terms
+                            </h4>
+                            <p>Select a flexible repayment plan that suits your cash flow, with terms from 12 to 60 months.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
+                    <div class="process__item">
+                        <div class="process__image">
+                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <span class="process-number">4</span>
+                        </div>
+                        <div class="process__content text-justify">
+                            <h4 class="mt-25 mb-10">
+                            Acquire Your Equipment
+                            </h4>
+                            <p>Once approved, use the funds to purchase or lease the equipment you need to grow your business.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="banner-three__info wow fadeInUp mt-50 px-3" data-wow-delay="600ms" data-wow-duration="1500ms" style="text-align: center;">
+                <a class="wow fadeInUp btn-one mt-0 " data-delay="1s" href="contact.php">Apply Now
+                    <i class="fa-regular fa-arrow-right-long"></i></a>
+            </div>
+        </div>
+    </section>
+    <section class="service-single-area pb-70 pt-70 h-screen">
         <div class="container">
             <div class="row g-4">
                 <div class="col-lg-12 order-2 order-lg-1">
                     <div class="service-single__left-item">
-                        <h3 class="title mb-30">Frequently Asked Questions ?</h3>
+                        <h3 class="title mb-30 text-center">Frequently Asked Questions ?</h3>
                         <div class="accordion" id="accordionExample">
                             <div class="accordion-item wow fadeInDown shadow border-none" data-wow-delay="00ms"
                                 data-wow-duration="1500ms">

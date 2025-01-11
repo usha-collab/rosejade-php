@@ -39,7 +39,7 @@ CSS TABLE OF CONTENTS
   --gradient-bg: linear-gradient(90deg, #d44467 -10.59%, #00060c 300.59%);
   --secondary-color: #3e8856;
   --main-bg: #ffffff;
-  --sub-bg: #f1f5f3;
+  --sub-bg: #effdf6;
   --heading-color: #0f0d1d;
   --paragraph: #585858;
   --span: #585858;
@@ -50,6 +50,7 @@ CSS TABLE OF CONTENTS
   --border-2px: 2px solid #eaecf0;
   --transition: all 0.3s ease-in-out;
   --shadow: 0px 4px 25px 0px #0000000f;
+  --h-screen:100%;
 }
 
 :root[data-theme=dark] {
@@ -1556,6 +1557,7 @@ button {
 .image img {
   width: 100%;
   object-fit: cover;
+  height:100%;
 }
 
 .primary-color {
@@ -2039,6 +2041,87 @@ input.main-search-input::placeholder {
 .cursor-outer.cursor-hover {
   opacity: 0;
 }
+.request-button {
+  position: fixed;
+  bottom: 100px;
+  right: 20px; 
+  background-color:var(--primary-color); 
+  color:var(--white); 
+  border: none;
+  border-radius: 50%; 
+  padding: 15px;
+  font-size: 18px; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); 
+  z-index: 1000; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.request-button i {
+  font-size:30px;
+}
+
+.request-button:hover {
+  background-color: var(--secondary-color); 
+  color: #ffffff; 
+}
+
+.custom-modal .modal-dialog {
+  position: fixed;
+  bottom: 30px; 
+  right: 20px;  
+  width: 500px;  
+  transform: none; 
+  z-index: 1050; 
+}
+
+.custom-modal .modal-content {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.custom-modal .btn-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+@media (max-width: 576px) { 
+  .custom-modal .modal-dialog {
+      width: 95%; 
+      margin: 0 auto; 
+      position: fixed; 
+      top: 5%;
+      left: 0;
+      right: 0;
+  }
+
+  .custom-modal .modal-content {
+      border-radius: 5px; 
+      padding: 15px;
+      max-height: 85vh; 
+      overflow-y: auto; 
+  }
+
+ 
+
+  .custom-modal .modal-body {
+      font-size: 14px; 
+  }
+
+  .custom-modal .form-control {
+      font-size: 14px; 
+      padding: 10px; 
+  }
+
+
+  .custom-modal .modal-header .btn-close {
+      font-size: 12px;
+      padding: 5px; 
+  }
+}
+
+
+
 
 .scroll-up {
   cursor: pointer;
@@ -2188,6 +2271,7 @@ input.main-search-input::placeholder {
   background-color: var(--primary-color);
   color: var(--white);
 }
+
 
 .dot .swiper-pagination-bullet, .dot-light .swiper-pagination-bullet {
   width: 20px;
@@ -3612,6 +3696,10 @@ color: var(--secondary-color);
 }
 .about-three-area {
   z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
 .about-three__box-up {
   position: absolute;
@@ -4321,13 +4409,13 @@ color: var(--secondary-color);
   overflow: hidden;
 }
 .testimonial-three__wrp {
-  margin-left: 19%;
-  margin-right: -70px;
+  /* margin-left: 19%;
+  margin-right: -70px; */
 }
 @media (max-width: 1399px) {
   .testimonial-three__wrp {
-    margin-left: 30px;
-    margin-right: 30px;
+    /* margin-left: 30px;
+    margin-right: 30px; */
   }
 }
 .testimonial-three__image {
@@ -4341,6 +4429,10 @@ color: var(--secondary-color);
 }
 .testimonial-three__item {
   box-shadow: none;
+}
+.modal-header h5{
+  color:var(--primary-color);
+  font-size:30px;
 }
 
 .talk-us__item {

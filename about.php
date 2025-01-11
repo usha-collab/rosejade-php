@@ -5,7 +5,7 @@
 
     <main>
         <!-- Page banner area start here -->
-        <section class="banner__inner-page bg-image pt-180 pb-180 bg-image"
+        <section class="banner__inner-page bg-image pt-180 pb-180 bg-image h-screen"
             data-background="assets/images/banner/about-us.png">
             <div class="shape2 wow slideInLeft" data-wow-delay="00ms" data-wow-duration="1500ms">
                 <img src="assets/images/banner/inner-banner-shape2.png" alt="shape">
@@ -27,7 +27,7 @@
         <!-- Page banner area end here -->
 
         <!-- About area start here -->
-    <section class="about-two-area pt-120">
+    <section class="about-two-area pt-70 h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
@@ -57,7 +57,7 @@
             </div>
         </div>
     </section>
-    <section class="about-two-area">
+    <section class="about-two-area h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
@@ -89,7 +89,7 @@
             </div>
         </div>
     </section>
-    <section class="about-two-area">
+    <section class="about-two-area h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
@@ -123,7 +123,7 @@
             </div>
         </div>
     </section>
-        <section class="service-three-area pb-120">
+        <section class="service-three-area pb-70 h-screen">
             <div class="service-three__shape">
                 <img class="sway__animationX" src="assets/images/shape/service-three-shape.png" alt="shape">
             </div>
@@ -202,6 +202,93 @@
                 </div>
             </div>
         </section>
+        <section class="process-area pt-70 pb-70 h-screen">
+        <div class="container">
+            <div class="section-header text-center mb-60">
+                <h2 class="wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">What Sets Us Apart?
+                </h2>
+                <p class="wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">At Rose Jade Inc., we don’t believe in a one-size-fits-all approach. Here’s what makes us different:
+
+</p>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
+                    <div class="process__item">
+                        <div class="process-arry bobble__animation">
+                            <img src="assets/images/process/process-arry.png" alt="arry-icon">
+                        </div>
+                        <div class="process__image">
+                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <span class="process-number">1</span>
+                        </div>
+                        <div class="process__content text-justify">
+                            <h4 class=" mb-10">
+                            Fast and Hassle-Free Funding
+                            </h4>
+                            <p>We understand the urgency of business needs, which is why our funding process is quick and straightforward.</p>
+                        </div>
+                    </div>
+                </div>
+             
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
+                    <div class="process__item">
+                    <div class="process-arry bobble__animation">
+                            <img src="assets/images/process/process-arry.png" alt="arry-icon">
+                        </div>
+                        <div class="process__image">
+                            <img src="assets/images/process/Cash-01.png" alt="image">
+                            <span class="process-number">2</span>
+                        </div>
+                        <div class="process__content text-justify">
+                            <h4 class="mb-10">
+                            Trusted Partnerships
+                            </h4>
+                            <p>Our collaborations with leading funding providers ensure that you receive the most reliable and competitive financing options.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">
+                    <div class="process__item mb-100">
+                        <div class="process-arry bobble__animation">
+                            <img src="assets/images/process/process-arry.png" alt="arry-icon">
+                        </div>
+                        <div class="process__image">
+                            <img src="assets/images/process/Review-01.png" alt="image">
+                            <span class="process-number">3</span>
+                        </div>
+                        <div class="process__content text-justify">
+                            <h4 class=" mb-20">
+                            Tailored Solutions
+                            </h4>
+                            <p>Every business is unique, and so are our financing options. We work closely with you to design a plan that aligns with your goals.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
+                    <div class="process__item">
+                    <!-- <div class="process-arry bobble__animation">
+                            <img src="assets/images/process/process-arry.png" alt="arry-icon">
+                        </div> -->
+                        <div class="process__image">
+                            <img src="assets/images/process/Cash-01.png" alt="image">
+                            <span class="process-number">4</span>
+                        </div>
+                        <div class="process__content text-justify">
+                            <h4 class=" mb-35">
+                            Transparent Terms
+                            </h4>
+                            <p>No hidden fees, no surprises. We prioritize clarity and honesty in all our funding agreements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="banner-three__info wow fadeInUp mt-50 " data-wow-delay="600ms" data-wow-duration="1500ms" style="text-align: center;">
+                <a class="wow fadeInUp btn-one mt-0 " data-delay="1s" href="contact.php">Apply Now
+                    <i class="fa-regular fa-arrow-right-long"></i></a>
+            </div> -->
+        </div>
+    </section>
         <!-- Team area end here -->
     </main>
 
