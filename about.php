@@ -27,7 +27,38 @@
         <!-- Page banner area end here -->
 
         <!-- About area start here -->
-    <section class="about-two-area pt-70 h-screen">
+        <section class="about-two-area pt-70 h-screen">
+        <div class="about-two__shape">
+            <img src="assets/images/shape/about-two-shape.png" alt="shape">
+        </div>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-xl-6 text-justify">
+                    <div class="section-header pt-50">
+                        <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
+                            <!-- <img class="me-1" src="assets/images/icon/section-title.png" alt="icon"> -->
+                            Welcome to the Rose Jade Inc.
+                        </h5>
+                        <p class="wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">Ready to take your business to the next level? At Rose Jade, we make the process simple and transparent. Whether you’re looking for immediate funding through our Merchant Cash Advance, a flexible Line of Credit, or essential Equipment Financing, we’re here to help.
+                            </p>
+                    </div>
+                </div>
+                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                    <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
+                        data-wow-duration="1500ms">
+                        <div class="about-three-dot">
+                            <img class="sway__animationX" src="assets/images/shape/about-three-dot.png" alt="shape">
+                        </div>
+                        <div class="faq__line sway__animation">
+                            <img src="assets/images/shape/faq-line.png" alt="image">
+                        </div>
+                        <img src="assets/images/about/about-us.jpg" alt="image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about-two-area  h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
