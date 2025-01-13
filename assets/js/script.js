@@ -30,18 +30,18 @@ CSS TABLE OF CONTENTS
 ------------------------------------------------------------------*/
 
 (function ($) {
-	("use strict");
-	// Preloader area start here ***
-	paceOptions = {
-		ajax: true,
-		document: true,
-		eventLag: false,
-	};
+	// ("use strict");
+	// // Preloader area start here ***
+	// paceOptions = {
+	// 	ajax: true,
+	// 	document: true,
+	// 	eventLag: false,
+	// };
 
-	Pace.on("done", function () {
-		$("#preloader").addClass("isdone");
-		$(".loading").addClass("isdone");
-	});
+	// Pace.on("done", function () {
+	// 	$("#preloader").addClass("isdone");
+	// 	$(".loading").addClass("isdone");
+	// });
 	// Preloader area end here ***
 
 	// Mouse cursor area start here ***
@@ -325,7 +325,7 @@ CSS TABLE OF CONTENTS
 				slidesPerView: 2,
 			},
 			992: {
-				slidesPerView: 2,
+				slidesPerView: 1,
 			},
 			320: {
 				slidesPerView: 1,

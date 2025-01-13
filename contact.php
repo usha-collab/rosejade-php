@@ -69,12 +69,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             $mail->isSMTP();
             $mail->Host = 'smtp.gmail.com';
             $mail->SMTPAuth = true;
-            $mail->Username = 'anisha@difm.tech'; // Your email
-            $mail->Password = 'aaeo sidw icwl veia'; // Your App Password
+            $mail->Username = 'anisha@difm.tech'; 
+            $mail->Password = 'aaeo sidw icwl veia'; 
             $mail->SMTPSecure = 'tls';
             $mail->Port = 587;
 
-            $mail->setFrom('info@rosejadeinc.com', 'Rose Jade');
+            $mail->setFrom('anisha@difm.tech', 'Rose Jade');
             $mail->addAddress('anisha@difm.tech');
             $mail->isHTML(true);
             $mail->Subject = 'Thank you for contacting us!';
@@ -368,10 +368,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                         $('#contactForm')[0].reset(); // Reset form
                     }
                 },
-                // error: function (xhr) {
-                //     console.error('Raw Response:', xhr.responseText);
-                //     alert('An unexpected error occurred.');
-                // }
+                error: function (xhr) {
+                    console.error('Raw Response:', xhr.responseText);
+                    alert('An unexpected error occurred.');
+                }
             });
         });
     });

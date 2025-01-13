@@ -1,0 +1,16 @@
+RewriteEngine On
+
+
+# RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php
+
+
+RewriteRule ^line-of-credit?$ line-of-credit.php
+RewriteRule ^contact-us?$ contact.php
+RewriteRule ^about-us?$ about.php
+RewriteRule ^merchant-cash-advances?$ merchant-cash-advances.php
+RewriteRule ^equipment-financing?$ equipment-financing.php
+RewriteRule ^terms-condition?$ terms-condition.php
+RewriteRule ^privacy-policy?$ privacy-policy.php

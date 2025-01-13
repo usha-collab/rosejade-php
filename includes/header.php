@@ -1,5 +1,7 @@
 
   <?php $page = substr($_SERVER["SCRIPT_NAME"],strrpos($_SERVER["SCRIPT_NAME"],"/")+1); ?>
+
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -37,7 +39,7 @@
     <body>
 
         <!-- Preloader area start -->
-        <div class="loading">
+        <!-- <div class="loading">
             <span class="text-capitalize">L</span>
             <span>o</span>
             <span>a</span>
@@ -47,7 +49,7 @@
             <span>g</span>
         </div>
         <div id="preloader">
-        </div>
+        </div> -->
         <!-- Preloader area end -->
 
         <!-- Mouse cursor area start here -->
@@ -66,25 +68,25 @@
                         <nav>
                             <ul>
                                 <li class="has-megamenu active">
-                                    <a href="index.php" class="<?= $page == 'index.php' ? 'active':''; ?>">Home</a>
+                                    <a href="./" class="<?= $page == 'index.php' ? 'active':''; ?>">Home</a>
                                 </li>
-                                <li><a href="about.php"class="<?= $page == 'about.php' ? 'active':''; ?>">About Us</a></li>
+                                <a href="./about-us" class="<?= $page == 'about.php' ? 'active' : ''; ?>">About Us</a>
                                 <li>
                                     <a href="#0"   class="<?= in_array($page, ['line-of-credit.php', 'merchant-cash-advances.php', 'equipment-financing.php']) ? 'active' : ''; ?>">Services</a>
                                     <ul class="sub-menu">
                                         <li>
-                                            <a href="line-of-credit.php" class="<?= $page == 'line-of-credit.php' ? 'active' : ''; ?>">Line of Credit</a>
+                                            <a href="./line-of-credit" class="<?= $page == 'line-of-credit.php' ? 'active' : ''; ?>">Line of Credit</a>
                                         </li>
                                         <li>
-                                            <a href="merchant-cash-advances.php" class="<?= $page == 'merchant-cash-advances.php' ? 'active' : ''; ?>">Merchant Cash Advances</a>
+                                            <a href="./merchant-cash-advances" class="<?= $page == 'merchant-cash-advances.php' ? 'active' : ''; ?>">Merchant Cash Advances</a>
                                         </li>
                                         <li>
                                             <a
-                                                href="equipment-financing.php" class="<?= $page == 'equipment-financing.php' ? 'active' : ''; ?>">Equipment Financing</a>
+                                                href="./equipment-financing" class="<?= $page == 'equipment-financing.php' ? 'active' : ''; ?>">Equipment Financing</a>
                                         </li>
                                     </ul>
                                 </li>
-                                <li><a href="contact.php" class="<?= $page == 'contact.php' ? 'active':''; ?>">Contact Us</a></li>
+                                <li><a href="./contact-us" class="<?= $page == 'contact.php' ? 'active':''; ?>">Contact Us</a></li>
                             </ul>
                         </nav>
                     </div>

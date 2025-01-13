@@ -280,7 +280,7 @@
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <img src="assets/images/process/application.png" alt="image">
                             <span class="process-number">1</span>
                         </div>
                         <div class="process__content text-justify">
@@ -297,11 +297,11 @@
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <img src="assets/images/process/approval.png" alt="image">
                             <span class="process-number">2</span>
                         </div>
                         <div class="process__content text-justify">
-                            <h4 class="mt-2 mb-35">
+                            <h4 class="mt-25 mb-35">
                             Quick Approval
                             </h4>
                             <p>Get a tailored financing decision within 3-4 hours based on your business needs.</p>
@@ -314,7 +314,7 @@
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <img src="assets/images/process/terms.png" alt="image">
                             <span class="process-number">3</span>
                         </div>
                         <div class="process__content text-justify">
@@ -326,9 +326,9 @@
                     </div>
                 </div>
                 <div class="col-lg-3 wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">
-                    <div class="process__item">
+                    <div class="process__item mb-100">
                         <div class="process__image">
-                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <img src="assets/images/process/equipment.png" alt="image">
                             <span class="process-number">4</span>
                         </div>
                         <div class="process__content text-justify">

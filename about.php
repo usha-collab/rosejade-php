@@ -34,12 +34,12 @@
         <div class="container">
             <div class="row g-4">
                 <div class="col-xl-6 text-justify">
-                    <div class="section-header pt-50">
+                    <div class="section-header pt-90">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                             <!-- <img class="me-1" src="assets/images/icon/section-title.png" alt="icon"> -->
                             Welcome to the Rose Jade Inc.
                         </h5>
-                        <p class="wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">Ready to take your business to the next level? At Rose Jade, we make the process simple and transparent. Whether you’re looking for immediate funding through our Merchant Cash Advance, a flexible Line of Credit, or essential Equipment Financing, we’re here to help.
+                        <p class="wow fadeInUp" data-wow-delay="400ms" data-wow-duration="1500ms">Ready to take your business to the next level? At Rose Jade, we make the process simple and transparent. Whether you’re looking for immediate funding through our <a href="merchant-cash-advances.php">Merchant Cash Advance,</a> a flexible <a href="line-of-credit.php">Line of Credit,</a> or essential <a href="equipment-financing.php">Equipment Financing,</a> we’re here to help.
                             </p>
                     </div>
                 </div>
@@ -52,7 +52,7 @@
                         <div class="faq__line sway__animation">
                             <img src="assets/images/shape/faq-line.png" alt="image">
                         </div>
-                        <img src="assets/images/about/about-us.jpg" alt="image">
+                        <img src="assets/images/about/about-us.png" alt="image">
                     </div>
                 </div>
             </div>
@@ -249,11 +249,11 @@
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <img src="assets/images/process/funds-2.png" alt="image">
                             <span class="process-number">1</span>
                         </div>
                         <div class="process__content text-justify">
-                            <h4 class=" mb-10">
+                            <h4 class="mt-25 mb-10">
                             Fast and Hassle-Free Funding
                             </h4>
                             <p>We understand the urgency of business needs, which is why our funding process is quick and straightforward.</p>
@@ -267,11 +267,11 @@
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Cash-01.png" alt="image">
+                            <img src="assets/images/process/partnership.png" alt="image">
                             <span class="process-number">2</span>
                         </div>
                         <div class="process__content text-justify">
-                            <h4 class="mb-10">
+                            <h4 class="mt-25 mb-10">
                             Trusted Partnerships
                             </h4>
                             <p>Our collaborations with leading funding providers ensure that you receive the most reliable and competitive financing options.</p>
@@ -284,11 +284,11 @@
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Review-01.png" alt="image">
+                            <img src="assets/images/process/solutions.png" alt="image">
                             <span class="process-number">3</span>
                         </div>
                         <div class="process__content text-justify">
-                            <h4 class=" mb-20">
+                            <h4 class="mt-25 mb-20">
                             Tailored Solutions
                             </h4>
                             <p>Every business is unique, and so are our financing options. We work closely with you to design a plan that aligns with your goals.</p>
@@ -301,11 +301,11 @@
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div> -->
                         <div class="process__image">
-                            <img src="assets/images/process/Cash-01.png" alt="image">
+                            <img src="assets/images/process/transparent-terms.png" alt="image">
                             <span class="process-number">4</span>
                         </div>
                         <div class="process__content text-justify">
-                            <h4 class=" mb-35">
+                            <h4 class="mt-25 mb-35">
                             Transparent Terms
                             </h4>
                             <p>No hidden fees, no surprises. We prioritize clarity and honesty in all our funding agreements.

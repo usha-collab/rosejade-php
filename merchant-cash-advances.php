@@ -271,18 +271,18 @@ include_once 'includes/header.php';
                 <h2 class="wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">How the Merchant Cash Advance Process Works
                 </h2>
             </div>
-            <div class="row align-items-center">
+            <div class="row align-items-center g-4">
                 <div class="col-lg-3 wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <div class="process__item">
                         <div class="process-arry bobble__animation">
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <img src="assets/images/process/mca-application.png" alt="image">
                             <span class="process-number">1</span>
                         </div>
                         <div class="process__content text-justify">
-                            <h4 class="mb-10">
+                            <h4 class="mt-25 mb-10">
                             Submit Your Application
                             </h4>
                             <p>Provide basic business details and financial information through our simple online form.</p>
@@ -295,11 +295,11 @@ include_once 'includes/header.php';
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Apply-01.png" alt="image">
+                            <img src="assets/images/process/mca-approval.png" alt="image">
                             <span class="process-number">2</span>
                         </div>
                         <div class="process__content">
-                            <h4 class=" mb-35 text-justify">
+                            <h4 class="mt-25 mb-65 text-justify">
                             Quick Approval
                             </h4>
                             <p class="text-justify">Get approved within 3-4 hours after our team reviews your application.</p>
@@ -312,11 +312,11 @@ include_once 'includes/header.php';
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div>
                         <div class="process__image">
-                            <img src="assets/images/process/Cash-01.png" alt="image">
+                            <img src="assets/images/process/funds-2.png" alt="image">
                             <span class="process-number">3</span>
                         </div>
                         <div class="process__content ">
-                            <h4 class=" mb-35 text-justify">
+                            <h4 class="mt-25 mb-65 text-justify">
                             Receive Your Funds
                             </h4>
                             <p class="text-justify">Access a lump-sum advance customized to your business’s cash flow needs.</p>
@@ -329,11 +329,11 @@ include_once 'includes/header.php';
                             <img src="assets/images/process/process-arry.png" alt="arry-icon">
                         </div> -->
                         <div class="process__image">
-                            <img src="assets/images/process/Cash-01.png" alt="image">
+                            <img src="assets/images/process/repayment.png" alt="image">
                             <span class="process-number">4</span>
                         </div>
                         <div class="process__content text-justify">
-                            <h4 class=" mb-10">
+                            <h4 class="mt-25 mb-10">
                             Repayment Made Simple
                             </h4>
                             <p class="text-justify">Repay the advance through a percentage of your future sales, ensuring manageable payments aligned with your revenue

@@ -4,7 +4,7 @@
 ?>
 <main>
     <!-- Banner area start here -->
-    <div class="banner-three-area h-screen">
+    <div class="banner-three-area">
         <div class="banner-three__bg">
             <img class="sway_Y__animation" src="assets/images/bg/banner-three-bg.png" alt="bg-image">
         </div>
@@ -56,7 +56,7 @@
     <!-- Banner area end here -->
 
     <!-- About area start here -->
-    <section class="about-area about-three-area sub-bg pt-70 h-screen">
+    <section class="about-area about-three-area sub-bg pt-70 ">
         <div class="about__shape wow slideInLeft" data-wow-delay="400ms" data-wow-duration="1500ms">
             <img src="assets/images/shape/about-three-line.png" alt="shape">
         </div>
@@ -67,7 +67,7 @@
             <img class="sway_Y__animation" src="assets/images/shape/about-three-box-down.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center g-4">
                 <div class="col-lg-5 order-2 order-lg-1">
                     <div class="about-three__left-item">
                         <div class="section-header mb-40 text-justify">
@@ -141,7 +141,7 @@
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center g-4">
                 <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
@@ -149,9 +149,9 @@
                             <img class="sway__animationX" src="assets/images/shape/about-three-dot.png" alt="shape">
                         </div>
                         <div class="faq__line sway__animation">
-                            <img src="assets/images/shape/faq-line.png" alt="image">
+                            <img src="assets/images/shape/faq-line.png" alt="faq">
                         </div>
-                        <img src="assets/images/about/get-started.png" alt="image">
+                        <img src="assets/images/about/get-started.png" alt="get-started">
                     </div>
                 </div>
                 <div class="col-xl-6">
@@ -186,7 +186,7 @@
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center g-4">
                 <div class="col-xl-6">
                     <div class="section-header pt-50 text-justify">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
@@ -237,7 +237,7 @@
             <div class="section-header text-center mb-60">
                 <h2 class="wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">Our Services</h2>
             </div>
-            <div class="row align-items-center">
+            <div class="row align-items-center g-4">
                 <div class="col-xl-4 col-md-6 wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <div class="service-three__item">
                         <div class="service-three__image image">
