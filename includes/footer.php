@@ -1,4 +1,31 @@
 <!-- Footer area start here -->
+ <style>
+    /* Error messages for individual fields */
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* General success message */
+.success-message {
+    color: green;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* General error message */
+.error-message {
+    color: red;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+ </style>
 <footer class="footer-area secondary-bg ">
     <div class="footer__shape-regular-left wow slideInLeft" data-wow-delay="00ms" data-wow-duration="1500ms">
         <img src="assets/images/shape/footer-regular-left.png" alt="shape">
@@ -73,15 +100,19 @@
                     teaching materials.</p>
 
                 <div class="newsletter__form">
-                    <form id="subscribeForm " action="" method="post">
-                        <input type="email" id="email" name="email" placeholder="Enter Your E-mail" required>
-                        <div class="error" id="emailError"></div>
+                    <form id="subscribeForm" >
+                        <input type="email" id="subscribeEmail" name="email" placeholder="Enter Your E-mail" >
+                       
                         <div class="btn-two">
                             <button type="submit" class="btn-subs">Subscribe <i
                             class="fa-regular fa-arrow-right-long pl-5"></i></button>
                         </div>
+                      
                     </form>
+                  
                 </div>
+                <div class="suberror" id="subemailError"></div>
+                <div id="dataResponse"></div>
             </div>
         </div>
     </div>
@@ -125,32 +156,38 @@
             </div>
             <div class="modal-body">
             <p class="wow fadeInUp pb-20" data-wow-delay="400ms" data-wow-duration="1500ms">Leave your contact info below for us to reach back to you</p>
-                <form>
+                <form id="requestCallForm">
                     <div class="mb-3">
-                        <input type="text" class="form-control" placeholder="Enter your name" required>
+                        <input type="text" id="name" name="name"class="form-control" placeholder="Enter your name">
+                        <div class="error" id="nameError"></div>
                     </div>
                     <div class="mb-3">
-                        <input type="email" class="form-control" placeholder="Enter your email" required>
+                        <input type="email" id="email" name="email"class="form-control" placeholder="Enter your email">
+                        <div class="error" id="emailError"></div>
                     </div>
                     <div class="mb-3">
-                        <input type="text" class="form-control" placeholder="Enter your contact" required>
+                        <input type="text" id ="contact" name="contact" class="form-control" placeholder="Enter your contact number">
+                        <div class="error" id="contactError"></div>
                     </div>
                     <div class="mb-3">
-                        <select class="form-control" id="exampleFormControlSelect1">
+                        <select class="form-control" id="business_age" name="business_age">
                             <option value="">Age of business</option>
                             <option value="less than 6 months">Less than 6 months</option>
                             <option value="6 months to 3 years">6 Months to 3 years</option>
                             <option value="more than 3 years">More than 3 years</option>
                         </select>
+                        <div class="error" id="businessAgeError"></div>
                     </div>
                     <div class="mb-3">
-                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
-                        <label class="form-check-label" for="exampleCheck1">I agree to receive calls and e-mails from
+                        <input type="checkbox" class="form-check-input" id="agreement" name="agreement">
+                        <label class="form-check-label" for="agreement" >I agree to receive calls and e-mails from
                             Rose Jade INC</label>
+                            <div class="error" id="agreementError"></div>
                     </div>
                     <button type="submit" class="btn-one">Send Message <i
                     class="fa-regular fa-arrow-right-long"></i></button>
                 </form>
+                <div id="formResponse"></div>
             </div>
         </div>
     </div>
@@ -204,6 +241,120 @@ document.getElementById('messageModal').addEventListener('hidden.bs.modal', func
 });
 </script>
 
+<script>
+
+document.getElementById('requestCallForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    // Clear previous errors
+    document.getElementById('nameError').textContent = '';
+    document.getElementById('emailError').textContent = '';
+    document.getElementById('contactError').textContent = '';
+    document.getElementById('businessAgeError').textContent = '';
+    document.getElementById('agreementError').textContent = '';
+    const formResponse = document.getElementById('formResponse');
+    formResponse.textContent = ''; // Clear the response message
+    formResponse.className = ''; // Clear previous styles
+
+    // Serialize form data
+    const formData = new FormData(this);
+
+    // Send AJAX request
+    fetch('request-call.php', {
+        method: 'POST',
+        body: formData,
+    })
+        .then(response => response.json())
+        .then(data => {
+            if (data.status === 'error') {
+                // Display validation errors
+                if (data.errors.name) {
+                    document.getElementById('nameError').textContent = data.errors.name;
+                    document.getElementById('nameError').classList.add('error');
+                }
+                if (data.errors.email) {
+                    document.getElementById('emailError').textContent = data.errors.email;
+                    document.getElementById('emailError').classList.add('error');
+                }
+                if (data.errors.contact) {
+                    document.getElementById('contactError').textContent = data.errors.contact;
+                    document.getElementById('contactError').classList.add('error');
+                }
+                if (data.errors.business_age) {
+                    document.getElementById('businessAgeError').textContent = data.errors.business_age;
+                    document.getElementById('businessAgeError').classList.add('error');
+                }
+                if (data.errors.agreement) {
+                    document.getElementById('agreementError').textContent = data.errors.agreement;
+                    document.getElementById('agreementError').classList.add('error');
+                }
+
+                // Display general response message
+                //formResponse.textContent = 'Please fix the errors above.';
+                formResponse.classList.add('error-message');
+            } else if (data.status === 'success') {
+                // Show success message and reset form
+                formResponse.textContent = data.message;
+                formResponse.classList.add('success-message');
+                document.getElementById('requestCallForm').reset();
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            formResponse.textContent = 'An error occurred. Please try again.';
+            formResponse.classList.add('error-message');
+        });
+});
+
+
+</script>
+<script>
+    
+    document.addEventListener('DOMContentLoaded', function () {
+    // Handle subscribe form
+    const subscribeForm = document.getElementById('subscribeForm');
+    if (subscribeForm) {
+        subscribeForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const email = document.getElementById('subscribeEmail').value;
+            console.log(email);
+            const dataResponse = document.getElementById('dataResponse');
+
+            // Clear previous messages
+            dataResponse.textContent = '';
+
+            // Prepare form data
+            const formData = new FormData();
+            formData.append('email', email);
+
+            // AJAX request for subscription
+            fetch('subscribe.php', {
+                method: 'POST',
+                body: formData,
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.status === 'error') {
+                        dataResponse.textContent = data.message;
+                        dataResponse.classList.add('error-message');
+                    } else if (data.status === 'success') {
+                        dataResponse.textContent = data.message;
+                        dataResponse.classList.add('success-message');
+                        subscribeForm.reset();
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    dataResponse.textContent = 'An error occurred. Please try again.';
+                    dataResponse.classList.add('error-message');
+                });
+        });
+    }
+});
+
+
+</script>
 
 </body>
 

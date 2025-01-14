@@ -1,103 +1,8 @@
 <?php
-
-error_reporting(E_ALL); // Enable error reporting for debugging
-ini_set('display_errors', 1);
-
-use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\Exception;
-
-require 'PHPMailer/src/PHPMailer.php';
-require 'PHPMailer/src/SMTP.php';
-require 'PHPMailer/src/Exception.php';
-include 'db.php';
 include 'includes/header.php';
-
-$response = ['status' => 'error', 'message' => '', 'errors' => []];
-
-function validateInput($data) {
-    return htmlspecialchars(stripslashes(trim($data)));
-}
-
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $name = validateInput($_POST['name']);
-    $email = validateInput($_POST['email']);
-    $message = validateInput($_POST['message']);
-
-    // Validate inputs
-    if (empty($name)) {
-        $response['errors']['name'] = "Name is required.";
-    } elseif (!preg_match("/^[a-zA-Z-' ]*$/", $name)) {
-        $response['errors']['name'] = "Only letters and spaces are allowed in the name.";
-    }
-
-    if (empty($email)) {
-        $response['errors']['email'] = "Email is required.";
-    } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        $response['errors']['email'] = "Invalid email format.";
-    }
-
-    if (empty($message)) {
-        $response['errors']['message'] = "Message is required.";
-    }
-    $stmt = $conn->prepare("SELECT id FROM contactus WHERE email = ?");
-    $stmt->bind_param("s", $email);
-    $stmt->execute();
-    $stmt->store_result();
-    if ($stmt->num_rows > 0) {
-        $response['errors']['email'] = "This email is already registered.";
-    }
-    $stmt->close();
-    // Return errors if any
-    if (!empty($response['errors'])) {
-        echo json_encode($response);
-        exit;
-    }
-
-    // Insert data into the database
-    $stmt = $conn->prepare("INSERT INTO contactus (name, email, message) VALUES (?, ?, ?)");
-    if (!$stmt) {
-        $response['message'] = 'Database error: ' . $conn->error;
-        echo json_encode($response);
-        exit;
-    }
-    $stmt->bind_param("sss", $name, $email, $message);
-
-    if ($stmt->execute()) {
-        // Send email
-        $mail = new PHPMailer(true);
-        try {
-            $mail->isSMTP();
-            $mail->Host = 'smtp.gmail.com';
-            $mail->SMTPAuth = true;
-            $mail->Username = 'anisha@difm.tech'; 
-            $mail->Password = 'aaeo sidw icwl veia'; 
-            $mail->SMTPSecure = 'tls';
-            $mail->Port = 587;
-
-            $mail->setFrom('anisha@difm.tech', 'Rose Jade');
-            $mail->addAddress('anisha@difm.tech');
-            $mail->isHTML(true);
-            $mail->Subject = 'Thank you for contacting us!';
-            $mail->Body = "<p>Dear $name,</p><p>Thank you for your message:</p><p>$message</p><p>Best regards,<br>Rose Jade</p>";
-
-            $mail->send();
-
-            $response['status'] = 'success';
-            $response['message'] = 'Message sent successfully!';
-        } catch (Exception $e) {
-            $response['message'] = 'Mailer Error: ' . $mail->ErrorInfo;
-        }
-    } else {
-        $response['message'] = 'Failed to insert data into the database.';
-    }
-
-    $stmt->close();
-    $conn->close();
-
-    echo json_encode($response);
-    exit;
-}
 ?>
+
+
 
 
 <main>
@@ -116,7 +21,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <div class="container">
             <h2 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">Contact Us</h2>
             <div class="breadcrumb-list wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1500ms">
-                <a href="index.php">Home</a><span><i class="fa-regular fa-angles-right mx-2"></i>Contact Us</span>
+                <a href="/">Home</a><span><i class="fa-regular fa-angles-right mx-2"></i>Contact Us</span>
             </div>
         </div>
     </section>
@@ -148,7 +53,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                                 </i>
                                 <div>
                                     <span class="text-white">Call Us 24/7</span>
-                                    <h5 class="mt-1"><a class="text-white" href="tel:(555) 123-4567">(555) 123-4567</a>
+                                    <h5 class="mt-1"><a class="text-white" href="tel:(555) 123-4567">718-594-6036</a>
                                     </h5>
                                 </div>
                             </li>
@@ -220,27 +125,26 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                                 process, we make accessing the funds you need fast and hassle-free.</p>
                         </div>
                         <div class="contact__form">
-                            <form id="contactForm" method="post" action="">
+                            <form id="contactForm">
                             <div id="response" class="mt-20"></div>
                                 <div class="row">
-                                    <div id="response" class="mt-20"></div>
                                     <div class="col-6">
                                         <label for="name">Your Name*</label>
                                         <input id="name" name="name" class="bg-transparent bor" type="text"
-                                            placeholder="Your Name">
+                                            placeholder="Enter Your Name">
                                         <div class="error" id="nameError"></div>
                                     </div>
                                     <div class="col-6">
                                         <label for="email">Your Email*</label>
                                         <input class="bg-transparent bor" id="email" type="email" name="email"
-                                            placeholder="Your Email">
+                                            placeholder="Enter Your E-mail">
                                         <div class="error" id="emailError"></div>
                                     </div>
                                 </div>
                                 <div class="text-area">
                                     <label for="massage">Write Message*</label>
                                     <textarea class="bg-transparent bor" id="massage" name="message"
-                                        placeholder="Write Message"></textarea>
+                                        placeholder="Write Your Message"></textarea>
                                     <div class="error" id="messageError"></div>
                                 </div>
                                 <div class="btn-two">
@@ -268,7 +172,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <div class="section-header">
                     <h5 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
-                    How We Handle Your Inquiries
+                    How We Handle Your Enquiries
                         </h5>
                         <span class="">Once you submit the form, our team will assess the urgency of your request based on the information provided. You can expect a response within the following timeframes:</span>
                         <ul class="mb-20">
@@ -334,49 +238,45 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
  include 'includes/footer.php';
  
  ?>
-
  <script>
+      $(document).ready(function () {
+    $('#contactForm').on('submit', function (e) {
+        e.preventDefault(); // Prevent page reload
+        $('#nameError').text('');
+        $('#emailError').text('');
+        $('#messageError').text('');
+        $('#response').text('');
 
-    $(document).ready(function () {
-        $('#contactForm').on('submit', function (e) {
-            e.preventDefault();
-            $('.error').text('');
-            $('#response').html('');
-
-            $.ajax({
-                url: 'contact.php', // Update with your PHP script's path
-                type: 'POST',
-                dataType: 'json', // Expect JSON response
-                data: $(this).serialize(),
-                success: function (response) {
-                    if (response.status === 'error') {
-                        if (response.errors) {
-                            if (response.errors.name) {
-                                $('#nameError').text(response.errors.name);
-                            }
-                            if (response.errors.email) {
-                                $('#emailError').text(response.errors.email);
-                            }
-                            if (response.errors.message) {
-                                $('#messageError').text(response.errors.message);
-                            }
-                        }
-                        alert(response.message || 'Validation errors occurred.');
-                    } else if (response.status === 'success') {
-                        alert(response.message); // Success alert
-                        $('#response').html('<p style="color:green;">' + response.message + '</p>');
-                        $('#contactForm')[0].reset(); // Reset form
+        $.ajax({
+            url: 'contact-code.php', // Update with the PHP file's path
+            type: 'POST',
+            dataType: 'json',
+            data: $(this).serialize(),
+            success: function (response) {
+                if (response.status === 'error') {
+                    if (response.errors.name) {
+                        $('#nameError').text(response.errors.name).css('color','red');
                     }
-                },
-                error: function (xhr) {
-                    console.error('Raw Response:', xhr.responseText);
-                    alert('An unexpected error occurred.');
+                    if (response.errors.email) {
+                        $('#emailError').text(response.errors.email).css('color','red');
+                    }
+                    if (response.errors.message) {
+                        $('#messageError').text(response.errors.message).css('color','red');
+                    }
+                } else if (response.status === 'success') {
+                    $('#response').text(response.message).css('color', 'green');
+                    $('#contactForm')[0].reset(); // Clear the form on success
                 }
-            });
+            },
+            error: function (xhr) {
+                console.error('Error:', xhr.responseText);
+                $('#response').text('An error occurred. Please try again.').css('color', 'red');
+            }
         });
     });
-</script>
+});
 
+    </script>
 
 
 
