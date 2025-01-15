@@ -29,7 +29,7 @@
                         </h4>
                         <p class="wow fadeInUp mt-20" data-wow-delay="400ms" data-wow-duration="1500ms">
                             At Rose Jade Inc, we specialize in <a href="merchant-cash-advances.php">Merchant
-                            Cash Advances (MCA),</a> <a href="line-of-credit.php"> Line of Credit,</a> and
+                            Cash Advances (MCA),</a> <span><a href="line-of-credit.php"> Line of Credit,</a></span> and
                             <a href="equipment-financing.php">Equipment Financing,</a> empowering small
                             businesses to streamline operations and
                             boost revenue. Our hassle-free solutions
@@ -141,8 +141,8 @@
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row align-items-center g-4">
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+            <div class="row align-items-center g-4 order-2 order-xl-1">
+                <div class="col-xl-6  wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -154,7 +154,7 @@
                         <img src="assets/images/about/get-started.png" alt="get-started">
                     </div>
                 </div>
-                <div class="col-xl-6">
+                <div class="col-xl-6 order-1 order-xl-2">
                     <div class="section-header pt-50 text-justify">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                             <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -186,8 +186,8 @@
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row align-items-center g-4">
-                <div class="col-xl-6">
+            <div class="row align-items-center g-4 ">
+                <div class="col-xl-6 order-2 order-xl-1 ">
                     <div class="section-header pt-50 text-justify">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                             <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -214,7 +214,7 @@
                             together.</p>
                     </div>
                 </div>
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="col-xl-6 order-1 order-xl-2 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">

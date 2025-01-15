@@ -33,7 +33,7 @@
         </div>
         <div class="container">
             <div class="row g-4">
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 text-justify order-2 order-xl-1">
                     <div class="section-header pt-90">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                             <!-- <img class="me-1" src="assets/images/icon/section-title.png" alt="icon"> -->
@@ -43,7 +43,7 @@
                             </p>
                     </div>
                 </div>
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="col-xl-6 order-1 order-xl-2 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -64,7 +64,7 @@
         </div>
         <div class="container">
             <div class="row g-4">
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="col-xl-6 order-2 order-xl-1 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -76,7 +76,7 @@
                         <img src="assets/images/about/our-mission.png" alt="our-mission" style="object:cover;">
                     </div>
                 </div>
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header pt-50">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                             <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -94,7 +94,7 @@
         </div>
         <div class="container">
             <div class="row g-4">
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header pt-50">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                             <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -105,7 +105,7 @@
                             </p>
                     </div>
                 </div>
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="col-xl-6 order-1 order-xl-2 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -125,7 +125,7 @@
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row g-4">
+            <div class="row g-4 order-1 order-xl-2">
                 <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
@@ -138,7 +138,7 @@
                         <img src="assets/images/about/our-story.png" alt="image">
                     </div>
                 </div>
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header">
                         <h5 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                             <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">

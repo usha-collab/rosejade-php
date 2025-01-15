@@ -1,5 +1,5 @@
 
-  <?php $page = substr($_SERVER["SCRIPT_NAME"],strrpos($_SERVER["SCRIPT_NAME"],"/")+1); ?>
+<?php $page = substr($_SERVER["SCRIPT_NAME"],strrpos($_SERVER["SCRIPT_NAME"],"/")+1); ?>
 
 
 <!DOCTYPE html>
@@ -72,7 +72,7 @@
                                 </li>
                                 <a href="./about-us" class="<?= $page == 'about.php' ? 'active' : ''; ?>">About Us</a>
                                 <li>
-                                    <a href="#0"   class="<?= in_array($page, ['line-of-credit.php', 'merchant-cash-advances.php', 'equipment-financing.php']) ? 'active' : ''; ?>">Services</a>
+                                    <a href="#0"   class="<?= in_array($page, ['line-of-credit.php', 'merchant-cash-advances.php', 'equipment-financing.php']) ? 'active' : ''; ?>">Services <span class="dropdown-icon">▼</span></a>
                                     <ul class="sub-menu">
                                         <li>
                                             <a href="./line-of-credit" class="<?= $page == 'line-of-credit.php' ? 'active' : ''; ?>">Line of Credit</a>

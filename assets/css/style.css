@@ -1993,6 +1993,9 @@ input.main-search-input::placeholder {
     opacity: 0;
   }
 } */
+ .dropdown-icon{
+  font-size:10px;
+ }
 .mouse-cursor {
   position: fixed;
   left: 0;

@@ -171,7 +171,7 @@
                     </div>
                     <div class="mb-3">
                         <select class="form-control" id="business_age" name="business_age">
-                            <option value="">Age of business</option>
+                            <option value="">Business Tenure</option>
                             <option value="less than 6 months">Less than 6 months</option>
                             <option value="6 months to 3 years">6 Months to 3 years</option>
                             <option value="more than 3 years">More than 3 years</option>

@@ -27,57 +27,15 @@
     <!-- Page banner area end here -->
 
     <!-- Service area start here -->
-    <!-- <section class="service-single-area pt-120">
-        <div class="container">
-            <div class="row g-4">
-                <div class="col-lg-12 order-2 order-lg-1">
-                    <div class="service-single__left-item">
-                        <div class="image mb-50">
-                            <img src="assets/images/service/equipment-financing.jpg" alt="image">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="about-two-area">
-        <div class="container">
-            <div class="row g-5  service-table">
-                <div class="col-xl-6  service-table-border text-justify">
-                    <div class="faq__image about-three__image image px-3">
-                        <h3 class="title mb-30">Fuel Your Business Growth with Equipment Financing
-                            at Rose Jade Inc.</h3>
-                        <p class="mb-20">At Rose Jade Inc., we recognize the critical role that
-                            quality equipment plays in driving your business forward. Whether you're
-                            aiming to replace outdated machinery, acquire specialized tools, or
-                            invest in the latest technology, our Equipment Financing solutions offer
-                            the flexibility you need. We provide tailored financing options that
-                            enable you to make the necessary upgrades while preserving your working
-                            capital and maintaining healthy cash flow.</p>
-                    </div>
-                </div>
-                <div class="col-xl-6  ">
-                    <div class="section-header px-3 ">
-                        <h3 class="title mb-30">Why Choose Equipment Financing?</h3>
-                        <p class="mb-20 text-justify">Equipment financing allows you to lease or purchase
-                            essential equipment for your business without requiring a large upfront
-                            payment. It provides an affordable way to access the tools you need to
-                            stay competitive and productive while maintaining financial stability.
-                        </p>
 
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
 
     <section class="service-single-area pt-70 h-screen">
         <div class="about-two__shape">
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row g-4">
-                <div class="col-xl-6 text-justify">
+            <div class="row g-4  ">
+                <div class="col-xl-6 text-justify order-2 order-xl-1">
                     <div class="section-header  service-title pt-70">
                     <h3 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -93,7 +51,7 @@
                             capital and maintaining healthy cash flow.</p>
                     </div>
                 </div>
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="col-xl-6 order-1 order-xl-2 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -110,8 +68,8 @@
     </section>
     <section class="service-single-area pt-70 h-screen">
         <div class="container">
-            <div class="row g-4">
-            <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+            <div class="row g-4  ">
+            <div class="col-xl-6 order-2 order-xl-1 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -123,7 +81,7 @@
                         <img src="assets/images/service/equipment-financing.jpg" alt="image">
                     </div>
                 </div>
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header service-title pt-70">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -146,8 +104,8 @@
             <img src="assets/images/shape/about-two-shape.png" alt="shape">
         </div>
         <div class="container">
-            <div class="row g-4">
-                <div class="col-xl-6 text-justify">
+            <div class="row g-4  ">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header service-title">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -190,7 +148,7 @@
                         </ul>
                     </div>
                 </div>
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="col-xl-6 order-1 order-xl-2 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -209,7 +167,7 @@
 
     <section class="service-single-area pt-70 h-screen">
         <div class="container">
-            <div class="row g-4">
+            <div class="row g-4  order-1 order-xl-2">
             <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
@@ -222,7 +180,7 @@
                         <img src="assets/images/service/eq-features.png" alt="image">
                     </div>
                 </div>
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header service-title">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">    

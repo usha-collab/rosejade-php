@@ -76,7 +76,7 @@ include_once 'includes/header.php';
         </div>
         <div class="container">
             <div class="row g-4">
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header service-title pt-50">
                     <h3 class="wow fadeInUp" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -92,7 +92,7 @@ include_once 'includes/header.php';
                             efficiently.</p>
                     </div>
                 </div>
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="col-xl-6 order-1 order-xl-2 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -110,7 +110,7 @@ include_once 'includes/header.php';
     <section class="service-single-area pt-70 h-screen">
         <div class="container">
             <div class="row g-4">
-            <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+            <div class="col-xl-6 order-2 order-xl-1 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -122,7 +122,7 @@ include_once 'includes/header.php';
                         <img src="assets/images/service/mca-why.png" alt="image">
                     </div>
                 </div>
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header service-title pt-70">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -143,7 +143,7 @@ include_once 'includes/header.php';
         </div>
         <div class="container">
             <div class="row g-4">
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-2 order-xl-1 text-justify">
                     <div class="section-header pt-50 service-title">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
@@ -186,7 +186,7 @@ include_once 'includes/header.php';
                         </ul>
                     </div>
                 </div>
-                <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+                <div class="col-xl-6 order-1 order-xl-2 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -205,8 +205,8 @@ include_once 'includes/header.php';
 
     <section class="service-single-area pt-70 h-screen">
         <div class="container">
-            <div class="row g-4">
-            <div class="col-xl-6 wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
+            <div class="row g-4 order-2 order-xl-1">
+            <div class="col-xl-6  wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="faq__image about-three__image image wow fadeInRight" data-wow-delay="200ms"
                         data-wow-duration="1500ms">
                         <div class="about-three-dot">
@@ -218,7 +218,7 @@ include_once 'includes/header.php';
                         <img src="assets/images/service/mca-rights.png" alt="image">
                     </div>
                 </div>
-                <div class="col-xl-6 text-justify">
+                <div class="col-xl-6 order-1 order-xl-2 text-justify">
                     <div class="section-header service-title">
                     <h3 class="wow fadeInUp mb-20" data-wow-delay="00ms" data-wow-duration="1500ms">
                     <img class="me-1" src="assets/images/icon/section-title.png" alt="icon">
